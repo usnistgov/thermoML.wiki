@@ -2,6 +2,7 @@ a subelement of [chemical](chemical) element.  This element is used to identify 
 
 |[[organizationIdentifier]]|[[organization]]|
 |:--:|:--:|
+| | |
 
 Location
 
