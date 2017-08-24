@@ -1,8 +1,10 @@
 a subelement of [citation](citation) element, it is part of a choice branch used to describe a conference proceedings.  It has the following associated elements:
 
-|[[conferenceTitle]]|[[confereneOrganizer]]|[[conferenceStartDate]]|[[conferenceEndDate]]|[[location]]|
-|:--:|:--:|:--:|:--:|:--:
-|[[conferenceStartMonth]]|[[conferenceEndMonth]]|[[paperIDNum]]|[[pages]]|[[volume]]
+|[[conferenceTitle]]|[[conferenceOrganizer]]|[[conferenceStartDate]]|[[conferenceEndDate]]|
+|:--:|:--:|:--:|:--:|
+|[[conferenceStartMonth]]|[[conferenceEndMonth]]|[[paperIDNum]]|
+|[[location]]|[[pages]]|[[volume]]|
+
 Location
 
 * [citation](citation) /
