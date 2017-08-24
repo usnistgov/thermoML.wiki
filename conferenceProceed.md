@@ -3,6 +3,7 @@ a subelement of [citation](citation) element, it is part of a choice branch used
 |[[conferenceTitle]]|[[confereneOrganizer]]|[[conferenceStartDate]]|[[conferenceEndDate]]|[[location]]|
 |:--:|:--:|:--:|:--:|:--:
 |[[conferenceStartMonth]]|[[conferenceEndMonth]]|[[paperIDNum]]|[[pages]]|[[volume]]
+
 Location
 
 * [citation](citation) /
