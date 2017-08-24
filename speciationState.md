@@ -1,7 +1,7 @@
 a optional field for the [chemical](chemical) element.  It captures the comprehensive compositional description for equilibrium or single species (subspecies ) associated with a compound restricted strings allow for the following selections:
 
 |equilibrium|single species|
-|:---:|:---:|:---:|:---:|:---:|
+|:---:|:---:|
 |insert description|insert description|
 
 locations:
