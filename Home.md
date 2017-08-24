@@ -17,7 +17,7 @@
 
 | About ThermoML  | Project & Community  | Thermodynamics Research Center | Technical<br> Documentation  |
 | :-----------: | :------: | :------------: | :-----------: |
-| ![tml_hex-small-1__2_](/eapfeif/thermoML/wiki/images/tmlhex-small-1.png)         | ![Picture1-1](/eapfeif/thermoML/wiki/images/Picture1-1.png)              |  <br><br>![trclogo](/eapfeif/thermoML/wiki/images/trclogo.png)Format: ![Alt Text](url)                         | ![pexels-photo-177598-1](/eapfeif/thermoML/wiki/images/pexels-photo-177598-1.png)  |
+| ![tmlhex-small-1](/eapfeif/thermoML/wiki/images/tmlhex-small-1.png)         | ![Picture1-1](/eapfeif/thermoML/wiki/images/Picture1-1.png)              |  <br><br>![trclogo](/eapfeif/thermoML/wiki/images/trclogo.png)Format: ![Alt Text](url)                         | ![pexels-photo-177598-1](/eapfeif/thermoML/wiki/images/pexels-photo-177598-1.png)  |
 |  [About ThermoML](https://www.nist.gov/mml/acmd/trc/thermoml)<br>[Namespace](http://old.iupac.org/namespaces/ThermoML/)  |  [[Project & Community]]  |  [Thermodynamics Research Center](https://www.nist.gov/mml/acmd/trc)  |  [[Technical documentation]]<br>[[thermoMLExamples]]  |
 |  Introducing ThermoML - its purpose and what it does  |  About the IUPAC standard for data communication and how to contribute | A link to the makers of ThermoML and our other projects | Detailed documentation on ThermoML and all XML components |
 
