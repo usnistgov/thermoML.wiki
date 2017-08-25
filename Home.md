@@ -23,4 +23,4 @@
 |  Introducing ThermoML - its purpose and what it does  |  About the IUPAC standard for data communication and how to contribute | A link to the makers of ThermoML and our other projects | Detailed documentation on ThermoML and all XML components |
 
 # Help
-Need help? check our [contact us page](contact us)
+Need help? check our [contact_us_page](contact_us)
