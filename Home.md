@@ -3,7 +3,8 @@
 ---
 # Schedule:
 - [x] April 2017 - Assemble Group distribute rough Draft of ThermoML for comments from Task Group Members
-- [x] August 2017 kick off teleconference, send out rough draft
+- [x] August 2017 kick off teleconference, send out rough draft.
+- [ ] Augusts/Sept 2017 -work on rough draft of wiki for [technical_documentation](technical_documentation)
 - [ ] September 2017-- in person meeting at ECTP, Gratz, Austria
 - [ ] November 2017--Rough proposal of document completed
 - [ ] January 2018-- Final Draft complete
