@@ -4,7 +4,7 @@
 # Schedule:
 - [x] April 2017 - Assemble Group distribute rough Draft of ThermoML for comments from Task Group Members
 - [x] August 2017 kick off teleconference, send out rough draft.
-- [ ] Augusts/Sept 2017 -work on rough draft of wiki for [technical_documentation](technical_documentation)
+- [ ] Augusts/Sept 2017 -work on rough draft of wiki for [[Technical documentation]]
 - [ ] September 2017-- in person meeting at ECTP, Gratz, Austria
 - [ ] November 2017--Rough proposal of document completed
 - [ ] January 2018-- Final Draft complete
@@ -23,4 +23,4 @@
 |  Introducing ThermoML - its purpose and what it does  |  About the IUPAC standard for data communication and how to contribute | A link to the makers of ThermoML and our other projects | Detailed documentation on ThermoML and all XML components |
 
 # Help
-Need help? check our [contact_us_page](contact_us)
+Need help? check our [[contact us page]]
