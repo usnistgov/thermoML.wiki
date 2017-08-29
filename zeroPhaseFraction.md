@@ -1,4 +1,4 @@
-an optional element for [phaseField](phaseField) elements to used to describe phase transitions uniquely.  The concept of zero phase fraction applies to identify where boundaries between phases occur.  Below are examples of how some common phase transitions would be defined as zero phase fractions.
+an optional element for [phaseField](phaseField) elements used to describe phase transitions uniquely.  The concept of zero phase fraction applies to identify where boundaries between phases occur.  Below are examples of how some common phase transitions would be defined as zero phase fractions.
 
 ![image](/uploads/fffbcc2a14b88afb4cc94c29b804f7a1/image.png)
 
